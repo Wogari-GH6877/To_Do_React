@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+
+
+@theme {
+  --color-custom-blue: oklch(0.546 0.245 262.881);
+  --color-background-color: oklch(.93 .034 272.788);
+}
